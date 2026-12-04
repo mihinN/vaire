@@ -3,3 +3,4 @@
 *.o
 *.test
 /coverage.out
+./improve_llvmir.md
