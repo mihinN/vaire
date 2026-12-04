@@ -1,0 +1,4 @@
+starting C++ support 
+first thing is : adding c++ declaration catogeroes : use this : clang/AST/Decl.h
+
+

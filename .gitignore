@@ -1,0 +1,5 @@
+# Local build and test outputs
+/vaire
+*.o
+*.test
+/coverage.out
